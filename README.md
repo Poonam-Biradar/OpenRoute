@@ -1,20 +1,19 @@
-<img width="1919" height="1035" alt="image" src="https://github.com/user-attachments/assets/8a628382-0682-4357-bd6b-c7113c89cf99" /># 🚀 OpenRoute – AI Chat Router Platform
+# 🚀 OpenRoute – Intelligent AI Chat Router
 
-An intelligent AI-powered chat platform that routes user queries to the best-performing LLM models. Built with a modern full-stack architecture using React, FastAPI, and Firebase.
+OpenRoute is a full-stack AI-powered chat platform that automatically routes user queries to the most suitable large language model (LLM). It provides a seamless chat experience with optimized responses, real-time updates, and an intuitive user interface.
 
 ---
 
 ## 📌 Features
 
 * 🤖 AI Chat Interface
-* 🔀 Smart LLM Routing (RouteLLM / OpenRouter)
+* 🔀 Intelligent Model Routing
 * 💬 Real-time Chat with Firebase
 * 📜 Chat History Sidebar
-* ⚡ Fast and responsive UI
-* 🔐 User-based conversation storage
+* ⚡ Fast and Responsive UI
+* 🔐 User-based Conversations
 
 ---
-
 
 ## 🖥️ Tech Stack
 
@@ -37,7 +36,7 @@ An intelligent AI-powered chat platform that routes user queries to the best-per
 
 ### 🔹 1. Clone the repository
 
-```bash
+```bash id="2x8nva"
 git clone https://github.com/Poonam-Biradar/OpenRoute.git
 cd OpenRoute
 ```
@@ -46,7 +45,8 @@ cd OpenRoute
 
 ### 🔹 2. Setup Backend
 
-
+```bash id="5s8kzv"
+cd backend/SRM-backend/backend
 
 python -m venv venv
 venv\Scripts\activate
@@ -56,18 +56,28 @@ pip install -r req.txt
 python -m uvicorn app.main:app --reload
 ```
 
-👉 Backend runs at:
-http://127.0.0.1:8000
+Backend runs at: http://127.0.0.1:8000
 
 ---
 
-## 🔗 API Integration
+### 🔹 3. Setup Frontend
 
-Frontend communicates with backend APIs for:
+```bash id="9zk3lm"
+cd frontend/smart-ai-hub
 
-* Chat processing
-* LLM routing
-* Message handling
+npm install
+npm run dev
+```
+
+Frontend runs at: http://localhost:5173
 
 ---
 
+## 🔗 How It Works
+
+1. User enters a query
+2. Backend processes the request
+3. The system selects the most suitable LLM
+4. Response is displayed in the chat interface
+
+---
