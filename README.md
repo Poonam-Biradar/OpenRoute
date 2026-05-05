@@ -73,11 +73,3 @@ Frontend runs at: http://localhost:5173
 
 ---
 
-## 🔗 How It Works
-
-1. User enters a query
-2. Backend processes the request
-3. The system selects the most suitable LLM
-4. Response is displayed in the chat interface
-
----
